@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+
+# Packages and signing keys
+*.apk
+*.aab
+*.keystore
+*.jks
+
+.idea/
+.claude/
