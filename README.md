@@ -77,6 +77,12 @@ APK 在 `app/build/outputs/apk/release/`。它用你本机的调试密钥签名,
 | `app/.../ps/` | Photoshop 远程连接协议,以及在 Photoshop 里运行的脚本 |
 | `app/.../ui/Tank.kt` | 注水动画的水面模拟(一维浅水方程) |
 
+### 许可证
+
+Copyright (C) 2026 hirovv
+
+本项目以 [GNU Affero 通用公共许可证](LICENSE) 第 3 版或(由你选择)任何更新的版本发布(AGPL-3.0-or-later)。你可以使用、修改和再发布它;发布修改版,或把修改版作为网络服务提供给别人使用时,必须以同样的许可证公开源码。本软件不提供任何担保。
+
 本项目与 Adobe 无关。Photoshop 是 Adobe 的商标。
 
 ---
@@ -153,5 +159,11 @@ To run the tests, which use a simulated Photoshop and need no device:
 | `app/` | The app, in Kotlin and Jetpack Compose |
 | `app/.../ps/` | Photoshop's remote connection protocol, and the scripts that run inside Photoshop |
 | `app/.../ui/Tank.kt` | The water simulation of the entrance animation (1-D shallow water equations) |
+
+### License
+
+Copyright (C) 2026 hirovv
+
+This project is released under the [GNU Affero General Public License](LICENSE), version 3 or (at your option) any later version (AGPL-3.0-or-later). You may use, change and redistribute it; if you distribute a changed version, or let others use one over a network, you must offer them its source under the same license. It comes without any warranty.
 
 This project is not affiliated with Adobe. Photoshop is a trademark of Adobe.
