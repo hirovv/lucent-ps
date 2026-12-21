@@ -8,9 +8,10 @@
 
 把 Photoshop 正在画的画布实时显示在 Android 手机或平板上。只需要 Photoshop 自带的“远程连接”,电脑上不用装任何东西。
 
+**[下载最新版 APK](https://github.com/hirovv/lucent-ps/releases/latest)**(Android 8.0 或更新)
+
 <p>
   <img src="docs/water-zh.png" width="195" alt="找到电脑:卡片像水缸一样被注满">
-  <img src="docs/leak-zh.png" width="195" alt="点开卡片,输入密码">
   <img src="docs/guide-zh.png" width="195" alt="Photoshop 设置教程">
   <img src="docs/live-zh.png" width="195" alt="实时画布">
 </p>
@@ -91,9 +92,10 @@ Copyright (C) 2026 hirovv
 
 See the canvas you are working on in Photoshop live on an Android phone or tablet. It uses the remote connection built into Photoshop, so there is nothing to install on the computer.
 
+**[Download the latest APK](https://github.com/hirovv/lucent-ps/releases/latest)** (Android 8.0 or newer)
+
 <p>
   <img src="docs/water-en.png" width="195" alt="A computer is found: its card fills up like a tank of water">
-  <img src="docs/leak-en.png" width="195" alt="Tap the card and enter the password">
   <img src="docs/guide-en.png" width="195" alt="Where to find the settings in Photoshop">
   <img src="docs/live-en.png" width="195" alt="The live canvas">
 </p>
